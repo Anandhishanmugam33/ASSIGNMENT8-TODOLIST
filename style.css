@@ -1,0 +1,88 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container{
+    width: 500px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgb(210, 193, 193);
+}
+h1{
+    text-align: center;
+}
+
+.input-section{
+    display: flex;
+    gap: 10px;
+}
+
+input{
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    background: blue;
+    color: rgb(237, 239, 229);
+    border-radius: 5px;
+}
+
+button:hover{
+    opacity: 0.8;
+    background-color:#1919be;
+}
+.green{
+  background-color:darkgreen;  
+}
+.green:hover{
+    background-color: rgb(20, 135, 53);
+}
+
+.filters{
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+#todoList{
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+li{
+    background: #eee;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.completed{
+    /* text-decoration: line-through; */
+    color:lab(62.88% 35.51 66.97);
+}
+
+.todo-buttons{
+    display: flex;
+    gap: 5px;
+}
+
+.search-box{
+    margin-top: 15px;
+    width: 95%;
+}
